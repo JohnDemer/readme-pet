@@ -8,7 +8,7 @@
 
 **Gogo:** “( an egg is waiting )”
 
-*gone · gen 3 · 1942 hours old · currently **gone***
+*gone · gen 3 · 1952 hours old · currently **gone***
 
 ```
 food   ░░░░░░░░░░  water  ░░░░░░░░░░
@@ -32,7 +32,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *78d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *79d ago*
 
 ---
 
@@ -68,7 +68,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *80d ago*
+**@JohnDemer** — *81d ago*
 
 > water
 
@@ -76,11 +76,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*Koukou is gone. An egg was already waiting. This one is Gogo.* — *80d ago*
+*Koukou is gone. An egg was already waiting. This one is Gogo.* — *81d ago*
 
 ---
 
-*( nobody came. It did not make it. )* — *81d ago*
+*( nobody came. It did not make it. )* — *82d ago*
 
 ---
 
@@ -96,11 +96,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It did not make it. )* — *84d ago*
+*( nobody came. It did not make it. )* — *85d ago*
 
 ---
 
-**@JohnDemer** — *86d ago*
+**@JohnDemer** — *87d ago*
 
 > Drink
 
