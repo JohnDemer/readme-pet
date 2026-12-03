@@ -8,7 +8,7 @@
 
 **Gogo:** “( an egg is waiting )”
 
-*gone · gen 3 · 2019 hours old · currently **gone***
+*gone · gen 3 · 2048 hours old · currently **gone***
 
 ```
 food   ░░░░░░░░░░  water  ░░░░░░░░░░
@@ -28,15 +28,15 @@ It replies to everything else as well, in its own way.
 
 ## The conversation
 
-*( nobody came. It did not make it. )* — *81d ago*
+*( nobody came. It did not make it. )* — *82d ago*
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *81d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *83d ago*
 
 ---
 
-**@JohnDemer** — *82d ago*
+**@JohnDemer** — *83d ago*
 
 > Sleep
 
@@ -44,7 +44,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *82d ago*
+**@JohnDemer** — *83d ago*
 
 > Food
 
@@ -52,7 +52,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *82d ago*
+**@JohnDemer** — *83d ago*
 
 > Water
 
@@ -60,7 +60,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *82d ago*
+**@JohnDemer** — *83d ago*
 
 > Food
 
@@ -68,7 +68,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *84d ago*
+**@JohnDemer** — *85d ago*
 
 > water
 
@@ -76,15 +76,15 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*Koukou is gone. An egg was already waiting. This one is Gogo.* — *84d ago*
+*Koukou is gone. An egg was already waiting. This one is Gogo.* — *85d ago*
 
 ---
 
-*( nobody came. It did not make it. )* — *84d ago*
+*( nobody came. It did not make it. )* — *86d ago*
 
 ---
 
-**@JohnDemer** — *87d ago*
+**@JohnDemer** — *88d ago*
 
 > Hug
 
@@ -92,15 +92,15 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*Gogo is gone. An egg was already waiting. This one is Koukou.* — *87d ago*
+*Gogo is gone. An egg was already waiting. This one is Koukou.* — *88d ago*
 
 ---
 
-*( nobody came. It did not make it. )* — *88d ago*
+*( nobody came. It did not make it. )* — *89d ago*
 
 ---
 
-**@JohnDemer** — *89d ago*
+**@JohnDemer** — *91d ago*
 
 > Drink
 
@@ -108,7 +108,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *90d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *91d ago*
 
 ---
 
