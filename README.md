@@ -6,9 +6,9 @@
     >  _  <
 ```
 
-**Gogo:** “( the screen is quiet now )”
+**Gogo:** “( an egg is waiting )”
 
-*gone · gen 3 · 2067 hours old · currently **gone***
+*gone · gen 3 · 2078 hours old · currently **gone***
 
 ```
 food   ░░░░░░░░░░  water  ░░░░░░░░░░
@@ -32,11 +32,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *83d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *84d ago*
 
 ---
 
-**@JohnDemer** — *84d ago*
+**@JohnDemer** — *85d ago*
 
 > Sleep
 
@@ -44,7 +44,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *84d ago*
+**@JohnDemer** — *85d ago*
 
 > Food
 
@@ -52,7 +52,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *84d ago*
+**@JohnDemer** — *85d ago*
 
 > Water
 
@@ -60,7 +60,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *84d ago*
+**@JohnDemer** — *85d ago*
 
 > Food
 
@@ -80,7 +80,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It did not make it. )* — *86d ago*
+*( nobody came. It did not make it. )* — *87d ago*
 
 ---
 
@@ -96,11 +96,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It did not make it. )* — *89d ago*
+*( nobody came. It did not make it. )* — *90d ago*
 
 ---
 
-**@JohnDemer** — *91d ago*
+**@JohnDemer** — *92d ago*
 
 > Drink
 
