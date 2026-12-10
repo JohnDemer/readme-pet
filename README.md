@@ -8,7 +8,7 @@
 
 **Gogo:** “( the screen is quiet now )”
 
-*gone · gen 3 · 2197 hours old · currently **gone***
+*gone · gen 3 · 2214 hours old · currently **gone***
 
 ```
 food   ░░░░░░░░░░  water  ░░░░░░░░░░
@@ -28,11 +28,11 @@ It replies to everything else as well, in its own way.
 
 ## The conversation
 
-*( nobody came. It did not make it. )* — *88d ago*
+*( nobody came. It did not make it. )* — *89d ago*
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *89d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *90d ago*
 
 ---
 
@@ -68,7 +68,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *91d ago*
+**@JohnDemer** — *92d ago*
 
 > water
 
@@ -76,15 +76,15 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*Koukou is gone. An egg was already waiting. This one is Gogo.* — *91d ago*
+*Koukou is gone. An egg was already waiting. This one is Gogo.* — *92d ago*
 
 ---
 
-*( nobody came. It did not make it. )* — *92d ago*
+*( nobody came. It did not make it. )* — *93d ago*
 
 ---
 
-**@JohnDemer** — *94d ago*
+**@JohnDemer** — *95d ago*
 
 > Hug
 
@@ -92,11 +92,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*Gogo is gone. An egg was already waiting. This one is Koukou.* — *94d ago*
+*Gogo is gone. An egg was already waiting. This one is Koukou.* — *95d ago*
 
 ---
 
-*( nobody came. It did not make it. )* — *95d ago*
+*( nobody came. It did not make it. )* — *96d ago*
 
 ---
 
@@ -108,7 +108,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *97d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *98d ago*
 
 ---
 
