@@ -6,9 +6,9 @@
     >  _  <
 ```
 
-**Gogo:** “( the screen is quiet now )”
+**Gogo:** “( an egg is waiting )”
 
-*gone · gen 3 · 2281 hours old · currently **gone***
+*gone · gen 3 · 2301 hours old · currently **gone***
 
 ```
 food   ░░░░░░░░░░  water  ░░░░░░░░░░
@@ -28,15 +28,15 @@ It replies to everything else as well, in its own way.
 
 ## The conversation
 
-*( nobody came. It did not make it. )* — *92d ago*
+*( nobody came. It did not make it. )* — *93d ago*
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *92d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *93d ago*
 
 ---
 
-**@JohnDemer** — *93d ago*
+**@JohnDemer** — *94d ago*
 
 > Sleep
 
@@ -44,7 +44,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *93d ago*
+**@JohnDemer** — *94d ago*
 
 > Food
 
@@ -52,7 +52,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *93d ago*
+**@JohnDemer** — *94d ago*
 
 > Water
 
@@ -60,7 +60,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *93d ago*
+**@JohnDemer** — *94d ago*
 
 > Food
 
@@ -80,11 +80,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It did not make it. )* — *95d ago*
+*( nobody came. It did not make it. )* — *96d ago*
 
 ---
 
-**@JohnDemer** — *98d ago*
+**@JohnDemer** — *99d ago*
 
 > Hug
 
@@ -92,15 +92,15 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*Gogo is gone. An egg was already waiting. This one is Koukou.* — *98d ago*
+*Gogo is gone. An egg was already waiting. This one is Koukou.* — *99d ago*
 
 ---
 
-*( nobody came. It did not make it. )* — *98d ago*
+*( nobody came. It did not make it. )* — *99d ago*
 
 ---
 
-**@JohnDemer** — *100d ago*
+**@JohnDemer** — *101d ago*
 
 > Drink
 
@@ -108,7 +108,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *101d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *102d ago*
 
 ---
 
