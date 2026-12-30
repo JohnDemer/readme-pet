@@ -6,9 +6,9 @@
     >  _  <
 ```
 
-**Gogo:** “( an egg is waiting )”
+**Gogo:** “( the screen is quiet now )”
 
-*gone · gen 3 · 2686 hours old · currently **gone***
+*gone · gen 3 · 2695 hours old · currently **gone***
 
 ```
 food   ░░░░░░░░░░  water  ░░░░░░░░░░
@@ -32,7 +32,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *109d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *110d ago*
 
 ---
 
@@ -68,7 +68,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *111d ago*
+**@JohnDemer** — *112d ago*
 
 > water
 
@@ -76,11 +76,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*Koukou is gone. An egg was already waiting. This one is Gogo.* — *111d ago*
+*Koukou is gone. An egg was already waiting. This one is Gogo.* — *112d ago*
 
 ---
 
-*( nobody came. It did not make it. )* — *112d ago*
+*( nobody came. It did not make it. )* — *113d ago*
 
 ---
 
@@ -96,11 +96,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It did not make it. )* — *115d ago*
+*( nobody came. It did not make it. )* — *116d ago*
 
 ---
 
-**@JohnDemer** — *117d ago*
+**@JohnDemer** — *118d ago*
 
 > Drink
 
