@@ -8,7 +8,7 @@
 
 **Gogo:** “( the screen is quiet now )”
 
-*gone · gen 3 · 2758 hours old · currently **gone***
+*gone · gen 3 · 2766 hours old · currently **gone***
 
 ```
 food   ░░░░░░░░░░  water  ░░░░░░░░░░
@@ -32,7 +32,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It woke up on its own while nobody was here. )* — *112d ago*
+*( nobody came. It woke up on its own while nobody was here. )* — *113d ago*
 
 ---
 
@@ -68,7 +68,7 @@ It replies to everything else as well, in its own way.
 
 ---
 
-**@JohnDemer** — *114d ago*
+**@JohnDemer** — *115d ago*
 
 > water
 
@@ -76,11 +76,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*Koukou is gone. An egg was already waiting. This one is Gogo.* — *114d ago*
+*Koukou is gone. An egg was already waiting. This one is Gogo.* — *115d ago*
 
 ---
 
-*( nobody came. It did not make it. )* — *115d ago*
+*( nobody came. It did not make it. )* — *116d ago*
 
 ---
 
@@ -96,11 +96,11 @@ It replies to everything else as well, in its own way.
 
 ---
 
-*( nobody came. It did not make it. )* — *118d ago*
+*( nobody came. It did not make it. )* — *119d ago*
 
 ---
 
-**@JohnDemer** — *120d ago*
+**@JohnDemer** — *121d ago*
 
 > Drink
 
